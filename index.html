@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Izdihar — Portfolio</title>
+
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="page">
+
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="profile-card">
+                <img src="images/zahra.jpg" alt="Izdihar Achouri" class="avatar-photo">
+
+                <!-- inline SVG avatar
+                <svg class="avatar" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="avGrad" x1="0" x2="1">
+                            <stop offset="0" stop-color="#FFEDEE" />
+                            <stop offset="1" stop-color="#FFF6F6" />
+                        </linearGradient>
+                    </defs>
+                    <rect rx="18" width="120" height="120" fill="url(#avGrad)" />
+                    <circle cx="60" cy="44" r="22" fill="#FFD6D0" />
+                    <rect x="30" y="74" width="60" height="18" rx="9" fill="#FFD6D0" />
+                    <text x="60" y="80" font-family="Poppins, sans-serif" font-size="22" fill="#6B2E2A"
+                        text-anchor="middle" font-weight="600">Z</text>
+                </svg> -->
+
+                <h1 class="name">ACHOURI Izdihar</h1>
+                <p class="role">Master’s student in Computer Science – Data Engineering and Web Technologies</p>
+                <div class="contact-block">
+                    <a href="mailto:izdiharachouri@gmail.com" class="link"> izdiharachouri@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/izdihar-achouri-a5549b336/" class="link">Linkedin : Izdihar
+                        Achouri</a>
+                    <a href="https://github.com/Achouri-Izdihar" class="link"> Github : Achouri-Izdihar</a>
+                    <a href="https://wa.me/213699349870" target="_blank" class="link"> WhatsApp : +213699349870</a>
+
+                    <a href="CV_Achour_Izdihar.pdf" download class="link"> Download CV</a>
+                </div>
+
+                <div class="soft-info">
+                    <p><strong>Location</strong><br />Sétif, Algeria</p>
+                    <p><strong>Availability</strong><br />Open to internships </p>
+                </div>
+            </div>
+
+
+            <nav class="side-nav" aria-label="Main navigation">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </aside>
+
+
+        <!-- Main content -->
+        <main class="main">
+            <!-- Decorative floating shapes -->
+            <svg class="decor decor-top" viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                    <linearGradient id="g1" x1="0" x2="1">
+                        <stop offset="0" stop-color="#FDEBED" />
+                        <stop offset="1" stop-color="#FCEFEA" />
+                    </linearGradient>
+                </defs>
+                <path d="M0 30 Q50 0 100 30 T200 30 L200 0 L0 0 Z" fill="url(#g1)" />
+            </svg>
+
+
+            <section id="home" class="hero reveal">
+                <div class="hero-left">
+                    <h2 class="hello">Hello — I'm</h2>
+                    <h1 class="hero-name">ACHOURI Izdihar</h1>
+                    <p class="hero-sub">I build clean, thoughtful web experiences and like turning data into simple
+                        stories.</p>
+                    <p class="typewriter" aria-live="polite"></p>
+
+                    <div class="hero-cta">
+                        <a href="#w3d" class="btn"> W3D: blender project </a>
+                        <a href="#projects" class="btn btn-outline">See my projects</a>
+                        <a href="#contact" class="btn btn-outline">Contact me</a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <!-- stylized image card -->
+                    <div class="image-card">
+                        <svg class="flower" viewBox="0 0 200 200" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="fl1" x1="0" x2="1">
+                                    <stop offset="0" stop-color="#FFEAE8" />
+                                    <stop offset="1" stop-color="#FFF5F4" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="100" cy="100" r="90" fill="url(#fl1)" />
+                            <g transform="translate(20,20)" fill="#FFD6D0" opacity="0.95">
+                                <ellipse cx="60" cy="30" rx="18" ry="32" transform="rotate(-15 60 30)" />
+                                <ellipse cx="100" cy="60" rx="18" ry="32" transform="rotate(30 100 60)" />
+                                <ellipse cx="60" cy="90" rx="18" ry="32" transform="rotate(15 60 90)" />
+                                <ellipse cx="20" cy="60" rx="18" ry="32" transform="rotate(-30 20 60)" />
+                            </g>
+                            <circle cx="100" cy="90" r="12" fill="#6B2E2A" />
+                        </svg>
+                        <div class="image-caption">creative • curious • steady</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="card-section reveal">
+                <h3 class="section-title">About</h3>
+                <div class="card about-card">
+                    <p>
+                        I’m an informatics student who blends creativity with structure. I enjoy front-end development,
+                        small ML tasks (like car-price prediction), and building practical tools.
+                        For my projects I prioritize clarity, accessible UI, and clean code.
+                    </p>
+                    <ul class="about-list">
+                        <li>Strong fundamentals in HTML/CSS/JS</li>
+                        <li>Learning machine learning & data engineering</li>
+                        <li>Comfortable working with teams & deadlines</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="skills" class="card-section reveal">
+                <h3 class="section-title">Skills</h3>
+                <div class="skills-grid">
+                    <div class="skill-pill">
+                        <div class="skill-name">HTML</div>
+                        <div class="skill-bar">
+                            <div class="filler" data-value="92"></div>
+                        </div>
+                    </div>
+                    <div class="skill-pill">
+                        <div class="skill-name">CSS</div>
+                        <div class="skill-bar">
+                            <div class="filler" data-value="88"></div>
+                        </div>
+                    </div>
+                    <div class="skill-pill">
+                        <div class="skill-name">JavaScript</div>
+                        <div class="skill-bar">
+                            <div class="filler" data-value="74"></div>
+                        </div>
+                    </div>
+                    <div class="skill-pill">
+                        <div class="skill-name">Python</div>
+                        <div class="skill-bar">
+                            <div class="filler" data-value="76"></div>
+                        </div>
+                    </div>
+                    <div class="skill-pill">
+                        <div class="skill-name">JAVA</div>
+                        <div class="skill-bar">
+                            <div class="filler" data-value="76"></div>
+                        </div>
+                    </div>
+                    <div class="skill-pill">
+                        <div class="skill-name">C++</div>
+                        <div class="skill-bar">
+                            <div class="filler" data-value="76"></div>
+                        </div>
+                    </div>
+                    <div class="skill-pill">
+                        <div class="skill-name">JSP</div>
+                        <div class="skill-bar">
+                            <div class="filler" data-value="76"></div>
+                        </div>
+                    </div>
+                    <div class="skill-pill">
+                        <div class="skill-name">PHP</div>
+                        <div class="skill-bar">
+                            <div class="filler" data-value="76"></div>
+                        </div>
+                    </div>
+                    <div class="skill-pill">
+                        <div class="skill-name"> MySQL</div>
+                        <div class="skill-bar">
+                            <div class="filler" data-value="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-pill">
+                        <div class="skill-name">UI / UX basics</div>
+                        <div class="skill-bar">
+                            <div class="filler" data-value="70"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="w3d" class="card-section reveal">
+                <h3 class="section-title">Blender project </h3>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="proj-media" aria-hidden="true">
+                            <img src="images/table.png" alt="Table"
+                                style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+                        </div>
+                        <h4> Wooden Table Set – 3D Modeling </h4>
+                        <div class="tags">Blender • 3D Modeling </div>
+
+                        <button class="proj1-btn" data-title="Wooden Table Set" data-desc="This Blender project showcases 
+                            a simple interior scene including a wooden table, four chairs, a soft carpet, and a decorative vase. 
+                            The goal was to practice essential 3D modeling techniques, clean geometry, materials, 
+                            and simple texturing inside Blender. 
+                            This project is part of the W3D module, focusing on introductory modeling skills."
+                            data-report="files/Table_Report.pdf" data-blend="files/table.blend">Details</button>
+                    </article>
+
+                    <!-- Project 2 (with video) -->
+                    <article class="project-card">
+                        <div class="proj-media" aria-hidden="true">
+                            <img src="images/coffeecup.png" alt="Coffee Cup Simulation"
+                                style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+                        </div>
+                        <h4>Coffee Cup — 3D Fluid & Steam Simulation</h4>
+                        <div class="tags">Blender • 3D Modeling • Simulation </div>
+
+                        <button class="proj1-btn" data-title="Coffee Cup — 3D Fluid & Steam Simulation"
+                            data-desc="This project demonstrates the realistic flow of coffee inside a cup and the rising steam using Blender. It combines 3D modeling, fluid simulation, and particle effects for steam animation."
+                            data-blend="files/coffeecup.blend" data-video="files/coffeecup.mp4"
+                            data-report="files/coffeecupreport.pdf">
+                            Details
+                        </button>
+                    </article>
+
+                </div>
+            </section>
+
+
+
+            <section id="projects" class="card-section reveal">
+                <h3 class="section-title">Projects</h3>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="proj-media" aria-hidden="true">
+                            <img src="images/Library-System.png" alt="Library System Project Screenshot"
+                                style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+                        </div>
+                        <h4>Library System — Online Book Reservation Platform</h4>
+                        <div class="tags">HTML • CSS • JS • PHP • MySQL </div>
+                        <!-- <a href="https://github.com/your-username/discover-algeria" target="_blank">
+                            🔗 View on GitHub </a>   -->
+                        <button class="proj-btn" data-title="Library System"
+                            data-desc="Discover Algeria is an interactive web platform designed to promote tourism in Algeria
+                            The Library System is a web-based platform developed for the faculty’s library to allow students and staff to search for books, view their availability, and reserve them online.
+                            The system helps reduce time spent searching for books manually and makes the borrowing process more efficient by providing real-time information about the library’s collection">Details</button>
+                    </article>
+
+                    <!-- Project 2-->
+                    <article class="project-card">
+                        <div class="proj-media" aria-hidden="true">
+                            <img src="images/Discover-Algeria.png" alt="Discover Algeria Project Screenshot"
+                                style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+                        </div>
+                        <h4>Discover Algeria — Tourism Web Platform</h4>
+                        <div class="tags">HTML • CSS • JS • JESON</div>
+                        <!-- <a href="https://github.com/your-username/discover-algeria" target="_blank">
+                            🔗 View on GitHub </a>   -->
+                        <button class="proj-btn" data-title="Tourism Website" data-desc="Discover Algeria is an interactive web platform designed to promote tourism in Algeria
+                        by showcasing the country’s most famous touristic places, traditional foods, cultural clothing, 
+                        historical background, and hotels for accommodation.
+                        The website is organized by wilayas (provinces), making it easy for users to explore each region’s
+                        unique attractions and traditions. It also includes a quiz section with cultural questions to make learning 
+                        about Algeria fun and engaging.">Details</button>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="proj-media" aria-hidden="true">
+                            <img src="images/Weather-App.png" alt="Discover Algeria Project Screenshot"
+                                style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+                        </div>
+                        <h4>Weather App — Real-Time Weather Forecast</h4>
+                        <div class="tags">HTML • CSS • JavaScript • APS </div>
+                        <!-- <a href="https://github.com/your-username/discover-algeria" target="_blank">
+                            🔗 View on GitHub </a>   -->
+                        <button class="proj-btn" data-title="Weather Forecast"
+                            data-desc="The Weather App provides real-time weather updates for any city around the world.
+                            Users can simply enter a city name to instantly view temperature, humidity, pressure, wind speed, and weather conditions displayed with a clean, modern interface.
+                            It integrates an API to fetch live meteorological data and uses dynamic visuals to reflect the current sky condition.">Details</button>
+                    </article>
+
+                    <!-- Project 4-->
+                    <article class="project-card">
+                        <div class="proj-media" aria-hidden="true">
+                            <img src="images/Automatic-Translation.png"
+                                alt="Automatic Translation Application (NLP Project)"
+                                style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+                        </div>
+                        <h4>Automatic Translation Application (NLP Project)</h4>
+                        <div class="tags"> Python • NLP </div>
+                        <!-- <a href="https://github.com/your-username/discover-algeria" target="_blank">
+                            🔗 View on GitHub </a>   -->
+                        <button class="proj-btn" data-title="Automatic Translation Application (NLP Project)"
+                            data-desc="This project is a Natural Language Processing (NLP) based application developed in Python
+                            that performs automatic text translation between multiple languages. It uses machine learning and 
+                            deep learning techniques to understand linguistic structures and provide accurate translations.
+                            The system is capable of detecting the source language automatically and generating a fluent translation in the selected target language. It integrates tokenization, word embeddings, and sequence-to-sequence models (such as LSTM or Transformer) to ensure high-quality results.">Details</button>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card">
+                        <div class="proj-media" aria-hidden="true">
+                            <img src="images/Portfolio.png" alt="Portfolio"
+                                style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+                        </div>
+                        <h4>Portfolio (this page)</h4>
+                        <div class="tags">HTML • CSS • JS</div>
+                        <button class="proj-btn" data-title="Portfolio"
+                            data-desc="One-page responsive portfolio with animations and accessible layout.">Details</button>
+                    </article>
+                </div>
+            </section>
+
+
+
+            <section id="contact" class="card-section reveal">
+                <h3 class="section-title">Contact</h3>
+                <div class="card contact-card">
+                    <p>If you'd like to collaborate or ask about my projects — send a message. I usually reply by email.
+                    </p>
+                    <form id="contactForm" class="contact-form" action="https://formspree.io/f/movkzjyn"
+                        onsubmit="return false;">
+                        <input type="text" name="name" placeholder="Your name" required />
+                        <input type="email" name="email" placeholder="Your email" required />
+                        <textarea name="message" rows="4" placeholder="Message (short)" required></textarea>
+                        <div class="form-actions">
+                            <button class="btn primary" type="submit">Send message</button>
+                            <button class="btn ghost" type="reset">Reset</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <footer class="site-footer">
+                <p>© <span id="year"></span> ZAHRA — built with ❤️ </p>
+            </footer>
+        </main>
+    </div>
+
+
+    <!-- Project modal -->
+    <div id="modal" class="modal" role="dialog" aria-hidden="true">
+        <div class="modal-content">
+            <button class="close" aria-label="Close">✕</button>
+            <h4 id="modal-title"></h4>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <div id="projModal" class="modal"
+        style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); z-index:9999;">
+        <div class="modal-content"
+            style="max-width:700px; margin:50px auto; padding:20px; background:#fff; border-radius:8px; position:relative;">
+            <span class="close"
+                style="position:absolute; top:10px; right:20px; cursor:pointer; font-size:24px;">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-desc" style="margin-bottom:20px;"></p>
+
+
+            <!-- Rendered Video (hidden if no video) -->
+            <video id="modal-video" controls
+                style="width:100%; border-radius:8px; margin-bottom:20px; display:none;"></video>
+
+            <!-- Fallback image for projects without video -->
+            <img id="modal-image" style="width:100%; border-radius:8px; margin-bottom:20px; display:none;">
+
+
+            <!-- Download Links -->
+            <div id="modal-links">
+                <a id="modal-blend" href="" download class="link"
+                    style="display:inline-block; margin-right:15px;">Download .blend
+                    file</a>
+                <a id="modal-blend" href="" download class="link"
+                    style="display:inline-block; margin-right:15px;">Download video</a>
+                <a id="modal-report" href="" download class="link">Download Project Report</a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
